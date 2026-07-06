@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Alex Rivera — Full-Stack Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#top" class="mark">
+        <span class="mark-bracket">[</span>AR<span class="mark-bracket">]</span>
+      </a>
+      <nav class="site-nav">
+        <a href="#projects">Sec.02 Projects</a>
+        <a href="#skills">Sec.03 Skills</a>
+        <a href="#contact">Sec.04 Contact</a>
+      </nav>
+      <span class="status-chip" id="api-status" title="Live status of the backend API">
+        <span class="dot"></span> <span id="api-status-text">checking API…</span>
+      </span>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO / BLUEPRINT SHEET ============ -->
+    <section class="sheet hero" id="hero">
+      <div class="crop crop-tl" aria-hidden="true"></div>
+      <div class="crop crop-tr" aria-hidden="true"></div>
+      <div class="crop crop-bl" aria-hidden="true"></div>
+      <div class="crop crop-br" aria-hidden="true"></div>
+
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">SHEET A—01 &nbsp;·&nbsp; DRAWING: PORTFOLIO/ELEVATION</p>
+          <h1>Alex Rivera<br><span class="accent">builds full-stack software.</span></h1>
+          <p class="lede">
+            I design and ship products end to end — schema to server to screen.
+            React on the front, Node/Express or Django underneath, Postgres or
+            MongoDB holding the data together.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View the work</a>
+            <a class="btn btn-ghost" href="#contact">Start a project</a>
+          </div>
+        </div>
+
+        <aside class="titleblock" aria-label="Drawing title block">
+          <div class="tb-row tb-head">
+            <span>PORTFOLIO — BUILD SHEET</span>
+          </div>
+          <div class="tb-grid">
+            <div><span class="tb-label">DRAWN BY</span><span class="tb-value">A. Rivera</span></div>
+            <div><span class="tb-label">ROLE</span><span class="tb-value">Full-Stack Eng.</span></div>
+            <div><span class="tb-label">STACK</span><span class="tb-value">MERN / PERN</span></div>
+            <div><span class="tb-label">STATUS</span><span class="tb-value" id="tb-status">— loading —</span></div>
+            <div><span class="tb-label">REV.</span><span class="tb-value">2026.07</span></div>
+            <div><span class="tb-label">SCALE</span><span class="tb-value">1 : 1</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="sheet" id="projects">
+      <div class="wrap">
+        <p class="eyebrow">SEC.02 &nbsp;·&nbsp; SELECTED PROJECTS</p>
+        <h2>Things I've built</h2>
+
+        <div class="filter-row" id="project-filters">
+          <button class="chip is-active" data-filter="all">All</button>
+          <button class="chip" data-filter="web">Web</button>
+          <button class="chip" data-filter="mobile">Mobile</button>
+          <button class="chip" data-filter="data">Data</button>
+          <button class="chip" data-filter="devops">DevOps</button>
+        </div>
+
+        <div class="project-grid" id="project-grid">
+          <p class="loading-note">Loading projects from the API…</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="sheet" id="skills">
+      <div class="wrap">
+        <p class="eyebrow">SEC.03 &nbsp;·&nbsp; MATERIALS &amp; SPECIFICATION</p>
+        <h2>Skills &amp; tools</h2>
+        <div class="skills-columns" id="skills-columns">
+          <p class="loading-note">Loading skills from the API…</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="sheet" id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="eyebrow">SEC.04 &nbsp;·&nbsp; NOTES</p>
+          <h2>Let's build something</h2>
+          <p class="lede">
+            Have a project, a role, or just a question about how something here
+            was built? Send a note — it's saved straight to the database behind
+            this site.
+          </p>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <label>
+            Name
+            <input type="text" name="name" required maxlength="80" />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required maxlength="120" />
+          </label>
+          <label>
+            Subject <span class="opt">(optional)</span>
+            <input type="text" name="subject" maxlength="120" />
+          </label>
+          <label>
+            Message
+            <textarea name="body" rows="5" required maxlength="2000"></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary" id="contact-submit">Send message</button>
+          <p class="form-status" id="contact-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 Alex Rivera — built with HTML, CSS, JS &amp; Express.</span>
+      <span class="footer-legend">— · — end of sheet · —</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
